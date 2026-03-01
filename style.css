@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Banner to và nổi bật */
+.banner {
+    background-color: #fff;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+}
+
+.banner h1 {
+    color: darkred;
+    font-size: 2.5rem;
+}
+
+/* Slogan */
+.row {
+    display: flex;
+    background-color: lightgrey;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.block_3 {
+    flex: 1;
+    max-width: 300px;
+    text-align: center;
+}
+
+/* Container nội dung chính */
+.container {
+    max-width: 1200px; /* Độ rộng to vừa phải với màn hình */
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Cấu trúc Flexbox cho các phần nội dung */
+.section-flex {
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    gap: 40px; /* Khoảng cách giữa chữ và ảnh */
+}
+
+/* Đảo ngược vị trí ảnh cho phần Thể thao */
+.section-flex.reverse {
+    flex-direction: row-reverse;
+}
+
+.cell_text {
+    flex: 1;
+    font-size: 1.2rem; /* Làm chữ to hơn */
+}
+
+.cell_text h3 {
+    color: darkred;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.cell_img {
+    flex: 1;
+}
+
+.img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px; /* Bo góc ảnh cho đẹp */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Nút Chi tiết */
+.btn-detail {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 20px;
+    background-color: darkred;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Footer */
+footer {
+    background-color: lightgrey;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+.footer-col-60 { width: 60%; padding-left: 5%; }
+.footer-col-40 { width: 30%; }
+
+.link { color: navy; text-decoration: none; }
+.link:hover { text-decoration: underline; }
